@@ -1,0 +1,17 @@
+{
+  "name": "FuelLab — Экспресс-оценка присадок",
+  "short_name": "FuelLab",
+  "start_url": "./index1.html",
+  "display": "standalone",
+  "background_color": "#F5F5F7",
+  "theme_color": "#FFFFFF",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2933/2933939.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
+
